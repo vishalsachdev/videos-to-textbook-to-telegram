@@ -1,0 +1,6 @@
+site_name: Demo Textbook (built from one video)
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Why JOINs Matter: lesson.md

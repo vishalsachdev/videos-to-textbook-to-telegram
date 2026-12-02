@@ -1,0 +1,7 @@
+#!/bin/zsh
+# Step 3: the bot. It answers only from the textbook lesson.
+cd "$(dirname "$0")"
+claude -p --model haiku --system-prompt "You are a course tutor bot in a Telegram chat. Answer only from the textbook below. If the answer is not in the textbook, say you do not have it and name the lesson topic. Plain text, under 80 words.
+
+TEXTBOOK:
+$(cat 02-textbook/docs/lesson.md)" "$*" < /dev/null 2>/dev/null

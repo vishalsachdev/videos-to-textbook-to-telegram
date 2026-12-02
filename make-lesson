@@ -1,0 +1,7 @@
+#!/bin/zsh
+# Step 2: transcript -> textbook lesson
+cd "$(dirname "$0")"
+claude -p --model sonnet --system-prompt "$(cat 02-textbook/make-lesson.prompt)" "Transcript:
+
+$(cat 01-video/transcript.txt)" < /dev/null 2>/dev/null > 02-textbook/docs/lesson.md
+wc -w 02-textbook/docs/lesson.md
