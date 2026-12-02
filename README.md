@@ -41,3 +41,21 @@ The real versions: [BADM 554 Intelligent Textbook](https://vishalsachdev.github.
 - `fallback/`: a generated lesson and the lesson from the real textbook, for comparison.
 
 The real bot adds what this demo leaves out: retrieval across many lessons, per-learner memory, evals and a Telegram transport.
+
+## Resources
+
+Textbook:
+
+- [Intelligent Textbooks](https://dmccreary.github.io/intelligent-textbooks/) by Dan McCreary: the method behind the textbook, with learning graphs, glossaries and MicroSims.
+- [ibook-skills](https://github.com/dmccreary/ibook-skills): the agent skills that generate chapters, quizzes, glossaries and MicroSims.
+- [BADM 554 Intelligent Textbook](https://vishalsachdev.github.io/badm554-textbook/): the live course textbook this demo is cut from.
+- [MkDocs Material](https://squidfunk.github.io/mkdocs-material/): the site builder.
+
+Video:
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes): HTML rendered to video. The course's animated lecture videos are built with it, from the same scripts.
+
+Course tools:
+
+- [Canvas MCP](https://github.com/vishalsachdev/canvas-mcp): connects an agent to Canvas courses.
+- [Claude Code](https://claude.com/claude-code): the agent used for every step here.
